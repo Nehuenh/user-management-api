@@ -1,0 +1,27 @@
+meta {
+  name: postUser
+  type: http
+  seq: 1
+}
+
+post {
+  url: http://localhost:8080/user
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "userName": "Luffy",
+    "password": "MonkeyD",
+    "email": "luffy@sunny.com",
+    "city": "Goa",
+    "firstName": "Luffy",
+    "lastName": "Monkey",
+    "birthDate": "17/05/1990"
+  }
+}
+
+settings {
+  encodeUrl: true
+}
